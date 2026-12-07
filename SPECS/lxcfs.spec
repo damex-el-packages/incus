@@ -50,7 +50,6 @@ containers feel more like a virtual machine.
 %systemd_postun %{name}.service
 
 %files
-%defattr(-,root,root,-)
 %license COPYING
 %{_bindir}/%{name}
 %dir %{_libdir}/%{name}

@@ -102,7 +102,6 @@ Templates for creating LXC containers.
 %systemd_postun %{name}-monitord.service
 
 %files
-%defattr(-,root,root,-)
 %{_bindir}/%{name}-attach
 %{_bindir}/%{name}-autostart
 %{_bindir}/%{name}-cgroup
@@ -155,7 +154,6 @@ Templates for creating LXC containers.
 %{_datadir}/%{name}/%{name}.functions
 
 %files -n %{name}-libs
-%defattr(-,root,root,-)
 %dir %{_sysconfdir}/%{name}
 %config(noreplace) %{_sysconfdir}/%{name}/default.conf
 %config(noreplace) %{_sysconfdir}/sysconfig/%{name}
@@ -195,7 +193,6 @@ Templates for creating LXC containers.
 %dir %{_localstatedir}/cache/%{name}
 
 %files -n %{name}-devel
-%defattr(-,root,root,-)
 %dir %{_includedir}/%{name}
 %{_includedir}/%{name}/attach_options.h
 %{_includedir}/%{name}/lxccontainer.h
@@ -204,7 +201,6 @@ Templates for creating LXC containers.
 %{_libdir}/pkgconfig/%{name}.pc
 
 %files -n %{name}-templates
-%defattr(-,root,root,-)
 %dir %{_datadir}/%{name}/templates
 %{_datadir}/%{name}/templates/%{name}-busybox
 %{_datadir}/%{name}/templates/%{name}-download

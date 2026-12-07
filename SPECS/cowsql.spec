@@ -42,13 +42,11 @@ autoreconf -i
 %ldconfig_scriptlets
 
 %files
-%defattr(-,root,root,-)
 %license LICENSE
 %{_libdir}/libcowsql.so.0
 %{_libdir}/libcowsql.so.0.0.1
 
 %files -n %{name}-devel
-%defattr(-,root,root,-)
 %{_includedir}/cowsql.h
 %{_libdir}/libcowsql.so
 %{_libdir}/pkgconfig/%{name}.pc

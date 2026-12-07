@@ -42,13 +42,11 @@ autoreconf -i
 %ldconfig_scriptlets
 
 %files
-%defattr(-,root,root,-)
 %license LICENSE
 %{_libdir}/libraft.so.0
 %{_libdir}/libraft.so.0.0.0
 
 %files -n %{name}-devel
-%defattr(-,root,root,-)
 %{_includedir}/raft.h
 %dir %{_includedir}/raft
 %{_includedir}/raft/fixture.h

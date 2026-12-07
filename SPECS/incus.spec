@@ -298,7 +298,6 @@ fi
 %systemd_postun incus-user.service
 
 %files
-%defattr(-,root,root,-)
 %license COPYING
 %{_bindir}/incusd
 %{_bindir}/incus-user
@@ -318,12 +317,10 @@ fi
 %dir %attr(700, root, root) %{_localstatedir}/log/incus
 
 %files -n %{name}-client
-%defattr(-,root,root,-)
 %license COPYING
 %{_bindir}/incus
 
 %files -n %{name}-tools
-%defattr(-,root,root,-)
 %license COPYING
 %{_bindir}/fuidshift
 %{_bindir}/incus-benchmark
@@ -331,7 +328,6 @@ fi
 %{_bindir}/lxc-to-incus
 
 %files -n %{name}-agent
-%defattr(-,root,root,-)
 %license COPYING
 %dir %{_datadir}/incus
 %dir %{_datadir}/incus/agent
