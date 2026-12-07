@@ -32,7 +32,7 @@ Requires: xdelta
 Requires: xorriso
 Requires: xz
 Requires: %{name}-agent = %{version}-%{release}
-Requires: qemu-kvm-core
+Requires: qemu-kvm
 Recommends: lxcfs
 Recommends: btrfs-progs
 Recommends: ceph-common
