@@ -32,7 +32,6 @@ Requires: xdelta
 Requires: xorriso
 Requires: xz
 Requires: %{name}-agent = %{version}-%{release}
-Requires: qemu-img
 Requires: qemu-kvm-core
 Recommends: lxcfs
 Recommends: btrfs-progs
