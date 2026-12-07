@@ -41,7 +41,7 @@ Recommends: ceph-common
 Recommends: lvm2
 Recommends: xfsprogs
 Recommends: zfs
-BuildRequires: golang >= 1.26.0, golang < 1.27.0
+BuildRequires: golang >= 1.27.0, golang < 1.28.0
 BuildRequires: go-rpm-macros
 BuildRequires: gnupg2
 BuildRequires: cowsql-devel
