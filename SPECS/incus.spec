@@ -154,6 +154,7 @@ Documentation=https://linuxcontainers.org/incus
 
 [Service]
 EnvironmentFile=%{_sysconfdir}/default/incus
+Environment=INCUS_AGENT_PATH=%{_datadir}/incus/agent
 %ifarch x86_64
 Environment=INCUS_EDK2_PATH=%{_datadir}/edk2/ovmf
 %endif
@@ -230,7 +231,6 @@ Also=incus-user.socket
 EOF
 %{__cat} <<EOF > %{buildroot}%{_sysconfdir}/default/incus
 ARGUMENTS="--group incus-admin"
-INCUS_AGENT_PATH=%{_datadir}/incus/agent
 EOF
 %{__cat} <<EOF > %{buildroot}%{_sysconfdir}/default/incus-user
 ARGUMENTS="--group incus"
