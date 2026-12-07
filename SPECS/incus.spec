@@ -3,7 +3,7 @@
 Name: incus
 Version: 7.7
 Release: 1%{?dist}
-Summary: powerful system container and virtual machine manager
+Summary: Powerful system container and virtual machine manager
 License: Apache-2.0
 URL: https://linuxcontainers.org/incus
 Source0: https://linuxcontainers.org/downloads/%{name}/%{name}-%{version}.tar.xz
@@ -53,10 +53,10 @@ BuildRequires: sqlite-devel
 BuildRequires: systemd-devel
 
 %package -n %{name}-client
-Summary: command line client for Incus
+Summary: Command line client for Incus
 
 %package -n %{name}-tools
-Summary: extra tools for Incus
+Summary: Extra tools for Incus
 
 %package -n %{name}-agent
 Summary: Incus virtual machine guest agent
@@ -69,17 +69,20 @@ in a public cloud environment.
 %description -n %{name}-client
 Incus provides the ability to run containers and virtual machines locally
 along with very flexible networking and storage akin to what's offered
-in a public cloud environment. This package contains the command line client.
+in a public cloud environment.
+This package contains the command line client.
 
 %description -n %{name}-tools
 Incus provides the ability to run containers and virtual machines locally
 along with very flexible networking and storage akin to what's offered
-in a public cloud environment. This package contains additional command line tools.
+in a public cloud environment.
+This package contains additional command line tools.
 
 %description -n %{name}-agent
 Incus provides the ability to run containers and virtual machines locally
 along with very flexible networking and storage akin to what's offered
-in a public cloud environment. This package contains the virtual machine guest agent.
+in a public cloud environment.
+This package contains the virtual machine guest agent.
 
 %prep
 %{gpgverify -k2 -s1 -d0}

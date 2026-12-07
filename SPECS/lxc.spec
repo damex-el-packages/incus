@@ -25,16 +25,16 @@ Requires: %{name}-libs%{?_isa} = %{version}-%{release}
 Requires: %{name}-templates = %{version}-%{release}
 
 %package -n %{name}-libs
-Summary: runtime library files for LXC
+Summary: Runtime library files for LXC
 Requires: rsync
 %{?systemd_requires}
 
 %package -n %{name}-devel
-Summary: development files for LXC
+Summary: Development files for LXC
 Requires: %{name}-libs%{?_isa} = %{version}-%{release}
 
 %package -n %{name}-templates
-Summary: templates for %{name}
+Summary: Templates for %{name}
 BuildArch: noarch
 Requires: %{name}-libs = %{version}-%{release}
 
@@ -47,7 +47,7 @@ Runtime library files for LXC, providing process and resource isolation
 without the overhead of full virtualization.
 
 %description -n %{name}-devel
-Development headers and pkg-config files for building against liblxc.
+Development headers and pkg-config files for building against the LXC library.
 
 %description -n %{name}-templates
 Templates for creating LXC containers.

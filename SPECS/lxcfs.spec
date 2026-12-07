@@ -20,8 +20,8 @@ Requires: fuse3
 %{?systemd_requires}
 
 %description
-LXCFS is a small FUSE filesystem that makes Linux containers feel more
-like a virtual machine by providing container-aware /proc and /sys values.
+LXCFS is a small FUSE filesystem written with the intention of making Linux
+containers feel more like a virtual machine.
 
 %prep
 %{gpgverify -k2 -s1 -d0}
