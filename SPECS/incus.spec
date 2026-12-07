@@ -18,7 +18,6 @@ Requires: dnsmasq
 Requires: e2fsprogs
 Requires: fuse3
 Requires: gdisk
-Requires: genisoimage
 Requires: hwdata
 Requires: iproute
 Requires: iptables
@@ -30,6 +29,7 @@ Requires: rsync
 Requires: squashfs-tools
 Requires: tar
 Requires: xdelta
+Requires: xorriso
 Requires: xz
 Requires: %{name}-agent = %{version}-%{release}
 Requires: qemu-img
