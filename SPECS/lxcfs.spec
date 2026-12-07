@@ -1,3 +1,5 @@
+%define autochangelog * %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}\
+- History: https://github.com/damex-el-packages/incus/commits/production
 %define debug_package %{nil}
 %global _build_id_links none
 
@@ -65,5 +67,4 @@ containers feel more like a virtual machine.
 %dir %{_sharedstatedir}/%{name}
 
 %changelog
-* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
-- History: https://github.com/damex-el-packages/incus/commits/production
+%autochangelog

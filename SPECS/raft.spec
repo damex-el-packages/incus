@@ -1,3 +1,5 @@
+%define autochangelog * %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}\
+- History: https://github.com/damex-el-packages/incus/commits/production
 %define debug_package %{nil}
 %global _build_id_links none
 
@@ -55,5 +57,4 @@ autoreconf -i
 %{_libdir}/pkgconfig/%{name}.pc
 
 %changelog
-* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
-- History: https://github.com/damex-el-packages/incus/commits/production
+%autochangelog

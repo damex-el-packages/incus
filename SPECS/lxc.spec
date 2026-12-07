@@ -1,3 +1,5 @@
+%define autochangelog * %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}\
+- History: https://github.com/damex-el-packages/incus/commits/production
 %define debug_package %{nil}
 %global _build_id_links none
 
@@ -215,5 +217,4 @@ Templates for creating LXC containers.
 %{_datadir}/%{name}/config/userns.conf
 
 %changelog
-* %(date -u +"%%a %%b %%d %%Y") Roman Kuzmitskii <el-packages@damex.org> - %{version}-%{release}
-- History: https://github.com/damex-el-packages/incus/commits/production
+%autochangelog
