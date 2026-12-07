@@ -1,7 +1,7 @@
 %define debug_package %{nil}
 
 Name: incus
-Version: 7.6
+Version: 7.7
 Release: 1%{?dist}
 Summary: powerful system container and virtual machine manager
 License: Apache-2.0
