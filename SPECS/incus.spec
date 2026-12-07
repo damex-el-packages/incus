@@ -148,6 +148,7 @@ EOF
 [Unit]
 Description=Incus - Container and Virtual Machine Manager
 After=network-online.target incus.socket
+Wants=network-online.target
 Requires=incus.socket
 Documentation=https://linuxcontainers.org/incus
 
