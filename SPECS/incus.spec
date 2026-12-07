@@ -32,7 +32,6 @@ Requires: tar
 Requires: xdelta
 Requires: xz
 Requires: %{name}-agent = %{version}-%{release}
-Requires: edk2-ovmf
 Requires: qemu-img
 Requires: qemu-kvm-core
 Recommends: lxcfs
