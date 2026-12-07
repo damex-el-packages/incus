@@ -154,6 +154,9 @@ Documentation=https://linuxcontainers.org/incus
 
 [Service]
 EnvironmentFile=%{_sysconfdir}/default/incus
+%ifarch x86_64
+Environment=INCUS_EDK2_PATH=%{_datadir}/edk2/ovmf
+%endif
 ExecStart=%{_bindir}/incusd \$ARGUMENTS
 ExecStartPost=%{_bindir}/incusd waitready --timeout=600
 KillMode=process
